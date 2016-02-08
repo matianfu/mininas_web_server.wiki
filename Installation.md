@@ -2,6 +2,8 @@
 
 Debian Jessie 8.3 in virtualbox
 
+> virtualbox bridged networking is buggy for wifi connection. The alternative way is to use port forwarding with NAT. No need to set host / guest IP address. Port is enough. ssh (22) and http (80) should be forwarded.
+
 ## task-sel 
 
 select ssh server and standard utilities, but no desktop.
