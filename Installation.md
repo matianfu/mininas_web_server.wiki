@@ -2,18 +2,30 @@
 
 Debian Jessie 8.3 in virtualbox
 
-* task-sel standard 
-* vim, git
-* python-setuptools
-* python-pip
+## task-sel 
 
-https://virtualenv.pypa.io/en/latest/installation.html
+select ssh server and standard utilities, but no desktop.
+
+## python-pip
+
+Besides libtorrent (see below), pip is the only debian-distributed python package required.
+
 ```
-sudo pip install virtualenv (installed but not used)
-sudo pip install Django
+sudo pip install python-pip
 ```
+
+## virtualenv
+
 ```
+sudo pip install virtualenv
+```
+
+REF： https://virtualenv.pypa.io/en/latest/installation.html
+
+### mysql
+```
+sudo apt-get install mysql-server-5.5
 sudo apt-get install libmysqlclient-dev
 sudo apt-get install python-dev
-pip install mysql-python
+sudo pip install mysql-python
 ```
