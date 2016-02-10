@@ -31,3 +31,9 @@ sudo apt-get install libmysqlclient-dev
 sudo apt-get install python-dev
 sudo pip install mysql-python
 ```
+
+http://owaislone.org/blog/webpack-plus-reactjs-and-django/
+
+```
+npm install --save-dev react webpack webpack-bundle-tracker babel babel-loader babel-core babel-preset-es2015 babel-preset-react
+```
